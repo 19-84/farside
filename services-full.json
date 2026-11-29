@@ -41,9 +41,7 @@
     "test_url": "/watch?v=eBGIQ7ZuuiU",
     "fallback": "https://invidious.tiekoetter.com",
     "instances": [
-      "https://inv-ygg.nadeko.net",
       "https://inv.nadeko.net",
-      "https://invidious.nerdvpn.de",
       "https://invidious.tiekoetter.com",
       "https://yt.chocolatemoo53.com"
     ]
@@ -169,6 +167,7 @@
       "https://search.spiralab.org",
       "https://search.utilibre.org",
       "https://search.zina.dev",
+      "https://searx.idler.me",
       "https://searx.linxx.net",
       "https://searx.namejeff.xyz",
       "https://searx.oloke.xyz",
