@@ -4,7 +4,9 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
+      "https://redlib.privacy.deals",
       "https://redlib.reallyaweso.me",
       "https://redlib.zanity.net",
       "https://safereddit.com"
@@ -15,7 +17,9 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
+      "https://redlib.privacy.deals",
       "https://redlib.reallyaweso.me",
       "https://redlib.zanity.net",
       "https://safereddit.com"
@@ -139,6 +143,7 @@
       "https://search.incyberia.net",
       "https://search.inetol.net",
       "https://search.liuzj.net",
+      "https://search.lumy.live",
       "https://search.minus27315.dev",
       "https://search.pereira.is",
       "https://search.rhscz.eu",
@@ -146,6 +151,7 @@
       "https://search.serpensin.com",
       "https://search.spiralab.org",
       "https://search.utilibre.org",
+      "https://search.yuri.llc",
       "https://search.zina.dev",
       "https://searx.idler.me",
       "https://searx.linxx.net",
