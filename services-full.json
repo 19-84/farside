@@ -58,12 +58,10 @@
       "https://nitter.femboy.delivery",
       "https://nitter.ip6arpa.uk",
       "https://nitter.mie.foundation",
-      "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
       "https://nitter.privacyredirect.com",
       "https://nitter.tiekoetter.com",
       "https://nitterts.pages.dev",
-      "https://nohup.cz",
       "https://shitter.thepixora.com"
     ]
   },
@@ -160,6 +158,7 @@
       "https://search.incyberia.net",
       "https://search.inetol.net",
       "https://search.liuzj.net",
+      "https://search.lumy.live",
       "https://search.minus27315.dev",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
@@ -232,7 +231,6 @@
       "https://breezewiki.com",
       "https://breezewiki.moonshadow.dev",
       "https://breezewiki.nadeko.net",
-      "https://breezewiki.private.coffee",
       "https://breezewiki.pussthecat.org",
       "https://breezewiki.woodland.cafe",
       "https://bw.artemislena.eu",
@@ -256,8 +254,7 @@
     "instances": [
       "https://ao.bloat.cat",
       "https://ao.owo.si",
-      "https://o.sudovanilla.org",
-      "https://overflow.canine.tools"
+      "https://o.sudovanilla.org"
     ]
   },
   {
