@@ -4,6 +4,7 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
@@ -19,6 +20,7 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
@@ -58,6 +60,7 @@
       "https://nitter.femboy.delivery",
       "https://nitter.ip6arpa.uk",
       "https://nitter.mie.foundation",
+      "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
       "https://nitter.privacyredirect.com",
       "https://nitter.tiekoetter.com",
@@ -157,9 +160,11 @@
       "https://search.im-in.space",
       "https://search.incyberia.net",
       "https://search.inetol.net",
+      "https://search.jeremyh.xyz",
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
+      "https://search.pereira.is",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
       "https://search.serpensin.com",
@@ -226,6 +231,7 @@
     "test_url": "/balatrogame/wiki/Abandoned_Deck",
     "fallback": "https://breezewiki.com",
     "instances": [
+      "https://antifandom.com",
       "https://breeze.hostux.net",
       "https://breeze.mint.lgbt",
       "https://breezewiki.com",
