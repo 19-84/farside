@@ -172,7 +172,6 @@
       "https://search.utilibre.org",
       "https://search.yuri.llc",
       "https://search.zina.dev",
-      "https://searx.idler.me",
       "https://searx.linxx.net",
       "https://searx.namejeff.xyz",
       "https://searx.oloke.xyz",
@@ -250,7 +249,11 @@
     "fallback": "https://gothub.projectsegfau.lt",
     "instances": [
       "https://gothub.dev.projectsegfau.lt",
-      "https://gothub.projectsegfau.lt"
+      "https://gothub.libre.tw",
+      "https://gothub.lunar.icu",
+      "https://gothub.projectsegfau.lt",
+      "https://gothub.r4fo.com",
+      "https://gothub.wuemeli.com"
     ]
   },
   {
@@ -260,7 +263,8 @@
     "instances": [
       "https://ao.bloat.cat",
       "https://ao.owo.si",
-      "https://o.sudovanilla.org"
+      "https://o.sudovanilla.org",
+      "https://overflow.canine.tools"
     ]
   },
   {
