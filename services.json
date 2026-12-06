@@ -61,7 +61,8 @@
     "fallback": "https://scribe.privacyredirect.com",
     "instances": [
       "https://m.opnxng.com",
-      "https://scribe.privacyredirect.com"
+      "https://scribe.privacyredirect.com",
+      "https://scribe.r4fo.com"
     ]
   },
   {
@@ -135,7 +136,6 @@
       "https://priv.au",
       "https://sear.lurx.net",
       "https://search.catboy.house",
-      "https://search.ctq.ro",
       "https://search.ethibox.fr",
       "https://search.femboy.ad",
       "https://search.im-in.space",
@@ -188,7 +188,8 @@
     "test_url": "/title/tt0133093",
     "fallback": "https://libremdb.r4fo.com",
     "instances": [
-      "https://d.opnxng.com"
+      "https://d.opnxng.com",
+      "https://libremdb.r4fo.com"
     ]
   },
   {
@@ -215,6 +216,7 @@
       "https://breezewiki.moonshadow.dev",
       "https://breezewiki.nadeko.net",
       "https://breezewiki.pussthecat.org",
+      "https://breezewiki.r4fo.com",
       "https://breezewiki.woodland.cafe",
       "https://bw.artemislena.eu",
       "https://fandom.reallyaweso.me",
@@ -226,10 +228,8 @@
     "test_url": "/19-84/farside",
     "fallback": "https://gothub.projectsegfau.lt",
     "instances": [
-      "https://gothub.dev.projectsegfau.lt",
       "https://gothub.libre.tw",
       "https://gothub.lunar.icu",
-      "https://gothub.projectsegfau.lt",
       "https://gothub.r4fo.com",
       "https://gothub.wuemeli.com"
     ]
@@ -241,7 +241,8 @@
     "instances": [
       "https://ao.bloat.cat",
       "https://o.sudovanilla.org",
-      "https://overflow.canine.tools"
+      "https://overflow.canine.tools",
+      "https://overflow.r4fo.com"
     ]
   },
   {
