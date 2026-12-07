@@ -60,7 +60,6 @@
       "https://nitter.femboy.delivery",
       "https://nitter.ip6arpa.uk",
       "https://nitter.mie.foundation",
-      "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
       "https://nitter.privacyredirect.com",
       "https://nitter.r4fo.com",
@@ -250,10 +249,9 @@
     "test_url": "/19-84/farside",
     "fallback": "https://gothub.projectsegfau.lt",
     "instances": [
-      "https://gothub.libre.tw",
-      "https://gothub.lunar.icu",
-      "https://gothub.r4fo.com",
-      "https://gothub.wuemeli.com"
+      "https://gothub.dev.projectsegfau.lt",
+      "https://gothub.projectsegfau.lt",
+      "https://gothub.r4fo.com"
     ]
   },
   {
