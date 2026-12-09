@@ -63,7 +63,6 @@
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
       "https://nitter.privacyredirect.com",
-      "https://nitter.r4fo.com",
       "https://nitter.tiekoetter.com",
       "https://shitter.thepixora.com"
     ]
@@ -75,7 +74,6 @@
     "instances": [
       "https://m.opnxng.com",
       "https://scribe.privacyredirect.com",
-      "https://scribe.r4fo.com",
       "https://scribe.rawbit.ninja"
     ]
   },
@@ -155,7 +153,6 @@
       "https://priv.au",
       "https://sear.lurx.net",
       "https://search.catboy.house",
-      "https://search.ethibox.fr",
       "https://search.femboy.ad",
       "https://search.im-in.space",
       "https://search.incyberia.net",
@@ -209,8 +206,7 @@
     "fallback": "https://libremdb.r4fo.com",
     "instances": [
       "https://d.opnxng.com",
-      "https://libremdb.jeikobu.net",
-      "https://libremdb.r4fo.com"
+      "https://libremdb.jeikobu.net"
     ]
   },
   {
@@ -238,7 +234,6 @@
       "https://breezewiki.moonshadow.dev",
       "https://breezewiki.nadeko.net",
       "https://breezewiki.pussthecat.org",
-      "https://breezewiki.r4fo.com",
       "https://breezewiki.woodland.cafe",
       "https://bw.artemislena.eu",
       "https://fandom.reallyaweso.me",
@@ -251,8 +246,7 @@
     "fallback": "https://gothub.projectsegfau.lt",
     "instances": [
       "https://gothub.dev.projectsegfau.lt",
-      "https://gothub.projectsegfau.lt",
-      "https://gothub.r4fo.com"
+      "https://gothub.projectsegfau.lt"
     ]
   },
   {
@@ -263,8 +257,7 @@
       "https://ao.bloat.cat",
       "https://ao.owo.si",
       "https://o.sudovanilla.org",
-      "https://overflow.canine.tools",
-      "https://overflow.r4fo.com"
+      "https://overflow.canine.tools"
     ]
   },
   {
