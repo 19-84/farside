@@ -7,8 +7,8 @@
       "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
-      "https://redlib.r4fo.com",
-      "https://redlib.reallyaweso.me",
+      "https://redlib.privadency.com",
+      "https://redlib.thepixora.com",
       "https://safereddit.com"
     ]
   },
@@ -20,8 +20,8 @@
       "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
-      "https://redlib.r4fo.com",
-      "https://redlib.reallyaweso.me",
+      "https://redlib.privadency.com",
+      "https://redlib.thepixora.com",
       "https://safereddit.com"
     ]
   },
@@ -116,7 +116,6 @@
       "https://rimgo.ducks.party",
       "https://rimgo.hostux.net",
       "https://rimgo.privacyredirect.com",
-      "https://rimgo.reallyaweso.me",
       "https://rmgur.com"
     ]
   },
@@ -223,10 +222,7 @@
     "type": "gothub",
     "test_url": "/19-84/farside",
     "fallback": "https://gothub.projectsegfau.lt",
-    "instances": [
-      "https://gothub.dev.projectsegfau.lt",
-      "https://gothub.projectsegfau.lt"
-    ]
+    "instances": []
   },
   {
     "type": "anonymousoverflow",
@@ -234,8 +230,7 @@
     "fallback": "https://overflow.hostux.net",
     "instances": [
       "https://ao.bloat.cat",
-      "https://o.sudovanilla.org",
-      "https://overflow.canine.tools"
+      "https://o.sudovanilla.org"
     ]
   },
   {

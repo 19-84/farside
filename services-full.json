@@ -8,8 +8,7 @@
       "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
-      "https://redlib.r4fo.com",
-      "https://redlib.reallyaweso.me",
+      "https://redlib.privadency.com",
       "https://redlib.thepixora.com",
       "https://redlib.utilibre.org",
       "https://safereddit.com"
@@ -24,8 +23,7 @@
       "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
-      "https://redlib.r4fo.com",
-      "https://redlib.reallyaweso.me",
+      "https://redlib.privadency.com",
       "https://redlib.thepixora.com",
       "https://redlib.utilibre.org",
       "https://safereddit.com"
@@ -63,8 +61,8 @@
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
       "https://nitter.privacyredirect.com",
-      "https://nitter.tiekoetter.com",
-      "https://shitter.thepixora.com"
+      "https://nitter.r4fo.com",
+      "https://nitter.tiekoetter.com"
     ]
   },
   {
@@ -134,7 +132,6 @@
       "https://rimgo.hostux.net",
       "https://rimgo.nohost.network",
       "https://rimgo.privacyredirect.com",
-      "https://rimgo.reallyaweso.me",
       "https://rmgur.com"
     ]
   },
@@ -244,10 +241,7 @@
     "type": "gothub",
     "test_url": "/19-84/farside",
     "fallback": "https://gothub.projectsegfau.lt",
-    "instances": [
-      "https://gothub.dev.projectsegfau.lt",
-      "https://gothub.projectsegfau.lt"
-    ]
+    "instances": []
   },
   {
     "type": "anonymousoverflow",
@@ -256,8 +250,7 @@
     "instances": [
       "https://ao.bloat.cat",
       "https://ao.owo.si",
-      "https://o.sudovanilla.org",
-      "https://overflow.canine.tools"
+      "https://o.sudovanilla.org"
     ]
   },
   {
