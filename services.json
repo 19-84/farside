@@ -8,6 +8,7 @@
       "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
+      "https://redlib.reallyaweso.me",
       "https://redlib.thepixora.com",
       "https://safereddit.com"
     ]
@@ -21,6 +22,7 @@
       "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
+      "https://redlib.reallyaweso.me",
       "https://redlib.thepixora.com",
       "https://safereddit.com"
     ]
@@ -46,12 +48,6 @@
     "test_url": "/jack/status/20",
     "fallback": "https://nitter.jaydenha.uk",
     "instances": [
-      "https://nitter.catsarch.com",
-      "https://nitter.click",
-      "https://nitter.femboy.delivery",
-      "https://nitter.mie.foundation",
-      "https://nitter.mizuki.st",
-      "https://nitter.privacyredirect.com",
       "https://nitter.tiekoetter.com"
     ]
   },
@@ -162,7 +158,6 @@
       "https://searxng.deggo.fyi",
       "https://searxng.eshnetwork.space",
       "https://searxng.gdebest.net",
-      "https://searxng.jaydenha.uk",
       "https://searxng.shreven.org",
       "https://searxng.website",
       "https://shrt.win",
@@ -222,7 +217,10 @@
     "type": "gothub",
     "test_url": "/19-84/farside",
     "fallback": "https://gothub.projectsegfau.lt",
-    "instances": []
+    "instances": [
+      "https://gothub.dev.projectsegfau.lt",
+      "https://gothub.projectsegfau.lt"
+    ]
   },
   {
     "type": "anonymousoverflow",
