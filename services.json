@@ -4,12 +4,10 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
-      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
-      "https://redlib.thepixora.com",
       "https://safereddit.com"
     ]
   },
@@ -18,12 +16,10 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
-      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
-      "https://redlib.thepixora.com",
       "https://safereddit.com"
     ]
   },
@@ -200,7 +196,6 @@
     "test_url": "/balatrogame/wiki/Abandoned_Deck",
     "fallback": "https://breezewiki.com",
     "instances": [
-      "https://antifandom.com",
       "https://breeze.hostux.net",
       "https://breeze.mint.lgbt",
       "https://breezewiki.com",
