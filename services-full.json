@@ -51,8 +51,11 @@
     "test_url": "/jack/status/20",
     "fallback": "https://nitter.jaydenha.uk",
     "instances": [
+      "https://nitter.catsarch.com",
       "https://nitter.ip6arpa.uk",
+      "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
+      "https://nitter.r4fo.com",
       "https://nitter.tiekoetter.com",
       "https://shitter.privacy2026.st"
     ]
@@ -122,6 +125,7 @@
       "https://rimgo.catsarch.com",
       "https://rimgo.ducks.party",
       "https://rimgo.hostux.net",
+      "https://rimgo.manerakai.com",
       "https://rimgo.nohost.network",
       "https://rimgo.privacyredirect.com",
       "https://rmgur.com"
@@ -170,6 +174,7 @@
       "https://searxng.deggo.fyi",
       "https://searxng.eshnetwork.space",
       "https://searxng.gdebest.net",
+      "https://searxng.jaydenha.uk",
       "https://searxng.shreven.org",
       "https://searxng.website",
       "https://shrt.win",
