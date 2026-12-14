@@ -4,8 +4,8 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
-      "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
@@ -18,8 +18,8 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
-      "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
@@ -52,12 +52,14 @@
     "fallback": "https://nitter.jaydenha.uk",
     "instances": [
       "https://nitter.catsarch.com",
+      "https://nitter.click",
       "https://nitter.ip6arpa.uk",
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
       "https://nitter.r4fo.com",
       "https://nitter.tiekoetter.com",
-      "https://shitter.privacy2026.st"
+      "https://shitter.privacy2026.st",
+      "https://xcopy.uk"
     ]
   },
   {
@@ -157,7 +159,6 @@
       "https://search.pereira.is",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
-      "https://search.serpensin.com",
       "https://search.utilibre.org",
       "https://search.yuri.llc",
       "https://search.zina.dev",
@@ -236,10 +237,7 @@
     "type": "gothub",
     "test_url": "/19-84/farside",
     "fallback": "https://gothub.projectsegfau.lt",
-    "instances": [
-      "https://gothub.dev.projectsegfau.lt",
-      "https://gothub.projectsegfau.lt"
-    ]
+    "instances": []
   },
   {
     "type": "anonymousoverflow",
