@@ -56,8 +56,6 @@
       "https://nitter.ip6arpa.uk",
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
-      "https://nitter.r4fo.com",
-      "https://nitter.tiekoetter.com",
       "https://shitter.privacy2026.st",
       "https://xcopy.uk"
     ]
@@ -148,7 +146,6 @@
       "https://priv.au",
       "https://sear.lurx.net",
       "https://search.catboy.house",
-      "https://search.femboy.ad",
       "https://search.im-in.space",
       "https://search.incyberia.net",
       "https://search.inetol.net",
@@ -156,9 +153,7 @@
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
-      "https://search.pereira.is",
       "https://search.rhscz.eu",
-      "https://search.rowie.at",
       "https://search.utilibre.org",
       "https://search.yuri.llc",
       "https://search.zina.dev",
@@ -170,7 +165,6 @@
       "https://searx.party",
       "https://searx.rhscz.eu",
       "https://searx.ro",
-      "https://searx.tiekoetter.com",
       "https://searxng.bassblitzed.net",
       "https://searxng.deggo.fyi",
       "https://searxng.eshnetwork.space",
@@ -221,6 +215,7 @@
     "test_url": "/balatrogame/wiki/Abandoned_Deck",
     "fallback": "https://breezewiki.com",
     "instances": [
+      "https://antifandom.com",
       "https://breeze.hostux.net",
       "https://breeze.mint.lgbt",
       "https://breezewiki.com",
@@ -237,13 +232,16 @@
     "type": "gothub",
     "test_url": "/19-84/farside",
     "fallback": "https://gothub.projectsegfau.lt",
-    "instances": []
+    "instances": [
+      "https://gothub.projectsegfau.lt"
+    ]
   },
   {
     "type": "anonymousoverflow",
     "test_url": "/questions/6591213/how-do-i-rename-a-local-git-branch",
     "fallback": "https://overflow.hostux.net",
     "instances": [
+      "https://a.opnxng.com",
       "https://anonflow.aketawi.space",
       "https://ao.bloat.cat",
       "https://ao.owo.si",
@@ -256,6 +254,7 @@
     "fallback": "https://4get.ca",
     "instances": [
       "https://4.nboeck.de",
+      "https://4g.opnxng.com",
       "https://4get.ca",
       "https://4get.canine.tools",
       "https://4get.dcs0.hu",
