@@ -4,13 +4,12 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
-      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
+      "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
-      "https://redlib.utilibre.org",
-      "https://safereddit.com"
+      "https://redlib.utilibre.org"
     ]
   },
   {
@@ -18,13 +17,12 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
-      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
+      "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
-      "https://redlib.utilibre.org",
-      "https://safereddit.com"
+      "https://redlib.utilibre.org"
     ]
   },
   {
@@ -54,8 +52,9 @@
       "https://nitter.catsarch.com",
       "https://nitter.click",
       "https://nitter.ip6arpa.uk",
-      "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
+      "https://nitter.r4fo.com",
+      "https://nitter.tiekoetter.com",
       "https://shitter.privacy2026.st",
       "https://xcopy.uk"
     ]
@@ -125,7 +124,6 @@
       "https://rimgo.catsarch.com",
       "https://rimgo.ducks.party",
       "https://rimgo.hostux.net",
-      "https://rimgo.manerakai.com",
       "https://rimgo.nohost.network",
       "https://rimgo.privacyredirect.com",
       "https://rmgur.com"
@@ -153,7 +151,9 @@
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
+      "https://search.pereira.is",
       "https://search.rhscz.eu",
+      "https://search.serpensin.com",
       "https://search.utilibre.org",
       "https://search.yuri.llc",
       "https://search.zina.dev",
