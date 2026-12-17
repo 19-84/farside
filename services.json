@@ -43,8 +43,7 @@
     "fallback": "https://nitter.jaydenha.uk",
     "instances": [
       "https://nitter.catsarch.com",
-      "https://nitter.click",
-      "https://nitter.tiekoetter.com"
+      "https://nitter.click"
     ]
   },
   {
@@ -133,16 +132,14 @@
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
-      "https://search.pereira.is",
       "https://search.rhscz.eu",
-      "https://search.serpensin.com",
+      "https://search.rowie.at",
       "https://search.utilibre.org",
       "https://search.yuri.llc",
       "https://search.zina.dev",
       "https://searx.idler.me",
       "https://searx.linxx.net",
       "https://searx.namejeff.xyz",
-      "https://searx.oloke.xyz",
       "https://searx.ononoki.org",
       "https://searx.party",
       "https://searx.rhscz.eu",
@@ -212,6 +209,7 @@
     "test_url": "/19-84/farside",
     "fallback": "https://gothub.projectsegfau.lt",
     "instances": [
+      "https://gothub.dev.projectsegfau.lt",
       "https://gothub.projectsegfau.lt"
     ]
   },
