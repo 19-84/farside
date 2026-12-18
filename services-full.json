@@ -4,11 +4,13 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
+      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -17,11 +19,13 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://reddit.jeremyh.xyz",
       "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
+      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -54,6 +58,7 @@
       "https://nitter.ip6arpa.uk",
       "https://nitter.netbub.com",
       "https://nitter.r4fo.com",
+      "https://nitter.tiekoetter.com",
       "https://shitter.privacy2026.st",
       "https://xcopy.uk"
     ]
@@ -64,7 +69,10 @@
     "fallback": "https://scribe.privacyredirect.com",
     "instances": [
       "https://m.opnxng.com",
+      "https://sc.vern.cc",
+      "https://scribe.nixnet.services",
       "https://scribe.privacyredirect.com",
+      "https://scribe.r4fo.com",
       "https://scribe.rawbit.ninja"
     ]
   },
@@ -76,6 +84,7 @@
       "https://simplytranslate.leemoon.network",
       "https://simplytranslate.org",
       "https://st.odyssey346.dev",
+      "https://st.tokhmi.xyz",
       "https://translate.slipfox.xyz",
       "https://translate.tiekoetter.com"
     ]
@@ -135,7 +144,6 @@
     "instances": [
       "https://anonsearch.win",
       "https://baresearch.org",
-      "https://failsearx.culturanerd.it",
       "https://find.xenorio.xyz",
       "https://grep.vim.wtf",
       "https://kantan.cat",
@@ -152,16 +160,19 @@
       "https://search.minus27315.dev",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
+      "https://search.serpensin.com",
       "https://search.utilibre.org",
       "https://search.yuri.llc",
       "https://search.zina.dev",
       "https://searx.idler.me",
       "https://searx.linxx.net",
       "https://searx.namejeff.xyz",
+      "https://searx.oloke.xyz",
       "https://searx.ononoki.org",
       "https://searx.party",
       "https://searx.rhscz.eu",
       "https://searx.ro",
+      "https://searx.tiekoetter.com",
       "https://searxng.bassblitzed.net",
       "https://searxng.deggo.fyi",
       "https://searxng.eshnetwork.space",
@@ -182,7 +193,8 @@
       "https://q.307200.xyz",
       "https://q.opnxng.com",
       "https://quetre.jeikobu.net",
-      "https://quetre.r4fo.com"
+      "https://quetre.r4fo.com",
+      "https://quetre.tokhmi.xyz"
     ]
   },
   {
