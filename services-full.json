@@ -4,13 +4,10 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
-      "https://reddit.jeremyh.xyz",
-      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
-      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -19,13 +16,10 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
-      "https://reddit.jeremyh.xyz",
-      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
       "https://redlib.reallyaweso.me",
-      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -58,7 +52,6 @@
       "https://nitter.ip6arpa.uk",
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
-      "https://nitter.r4fo.com",
       "https://nitter.tiekoetter.com",
       "https://shitter.privacy2026.st",
       "https://xcopy.uk"
@@ -70,10 +63,7 @@
     "fallback": "https://scribe.privacyredirect.com",
     "instances": [
       "https://m.opnxng.com",
-      "https://sc.vern.cc",
-      "https://scribe.nixnet.services",
       "https://scribe.privacyredirect.com",
-      "https://scribe.r4fo.com",
       "https://scribe.rawbit.ninja"
     ]
   },
@@ -145,6 +135,7 @@
     "instances": [
       "https://anonsearch.win",
       "https://baresearch.org",
+      "https://failsearx.culturanerd.it",
       "https://find.xenorio.xyz",
       "https://grep.vim.wtf",
       "https://kantan.cat",
