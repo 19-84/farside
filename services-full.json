@@ -52,7 +52,6 @@
       "https://nitter.ip6arpa.uk",
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
-      "https://nitter.tiekoetter.com",
       "https://shitter.privacy2026.st",
       "https://xcopy.uk"
     ]
@@ -73,7 +72,6 @@
     "fallback": "https://simplytranslate.org",
     "instances": [
       "https://simplytranslate.leemoon.network",
-      "https://simplytranslate.org",
       "https://st.odyssey346.dev",
       "https://st.tokhmi.xyz",
       "https://translate.slipfox.xyz",
@@ -125,6 +123,7 @@
       "https://rimgo.hostux.net",
       "https://rimgo.nohost.network",
       "https://rimgo.privacyredirect.com",
+      "https://rimgo.reallyaweso.me",
       "https://rmgur.com"
     ]
   },
@@ -148,6 +147,7 @@
       "https://search.inetol.net",
       "https://search.jeremyh.xyz",
       "https://search.liuzj.net",
+      "https://search.lumy.live",
       "https://search.minus27315.dev",
       "https://search.pereira.is",
       "https://search.rhscz.eu",
