@@ -4,9 +4,10 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
-      "https://redlib.reallyaweso.me"
+      "https://redlib.tiekoetter.com"
     ]
   },
   {
@@ -14,9 +15,10 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://redlib.catsarch.com",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
-      "https://redlib.reallyaweso.me"
+      "https://redlib.tiekoetter.com"
     ]
   },
   {
@@ -42,7 +44,8 @@
     "instances": [
       "https://nitter.catsarch.com",
       "https://nitter.click",
-      "https://nitter.mizuki.st"
+      "https://nitter.mizuki.st",
+      "https://nitter.tiekoetter.com"
     ]
   },
   {
@@ -61,7 +64,6 @@
     "instances": [
       "https://simplytranslate.leemoon.network",
       "https://st.odyssey346.dev",
-      "https://st.tokhmi.xyz",
       "https://translate.slipfox.xyz",
       "https://translate.tiekoetter.com"
     ]
@@ -123,8 +125,8 @@
       "https://kantan.cat",
       "https://libresearch.space",
       "https://priv.au",
-      "https://sear.lurx.net",
       "https://search.catboy.house",
+      "https://search.femboy.ad",
       "https://search.im-in.space",
       "https://search.incyberia.net",
       "https://search.inetol.net",
@@ -132,7 +134,6 @@
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
-      "https://search.pereira.is",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
       "https://search.serpensin.com",
@@ -167,8 +168,7 @@
     "instances": [
       "https://q.307200.xyz",
       "https://q.opnxng.com",
-      "https://quetre.r4fo.com",
-      "https://quetre.tokhmi.xyz"
+      "https://quetre.r4fo.com"
     ]
   },
   {

@@ -4,10 +4,11 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
-      "https://redlib.reallyaweso.me",
+      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -16,10 +17,11 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
-      "https://redlib.reallyaweso.me",
+      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -52,6 +54,7 @@
       "https://nitter.ip6arpa.uk",
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
+      "https://nitter.tiekoetter.com",
       "https://shitter.privacy2026.st",
       "https://xcopy.uk"
     ]
@@ -73,7 +76,6 @@
     "instances": [
       "https://simplytranslate.leemoon.network",
       "https://st.odyssey346.dev",
-      "https://st.tokhmi.xyz",
       "https://translate.slipfox.xyz",
       "https://translate.tiekoetter.com"
     ]
@@ -140,8 +142,8 @@
       "https://kantan.cat",
       "https://libresearch.space",
       "https://priv.au",
-      "https://sear.lurx.net",
       "https://search.catboy.house",
+      "https://search.femboy.ad",
       "https://search.im-in.space",
       "https://search.incyberia.net",
       "https://search.inetol.net",
@@ -149,7 +151,6 @@
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
-      "https://search.pereira.is",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
       "https://search.serpensin.com",
@@ -185,8 +186,7 @@
       "https://q.307200.xyz",
       "https://q.opnxng.com",
       "https://quetre.jeikobu.net",
-      "https://quetre.r4fo.com",
-      "https://quetre.tokhmi.xyz"
+      "https://quetre.r4fo.com"
     ]
   },
   {
