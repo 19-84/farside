@@ -4,7 +4,6 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
-      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
@@ -17,7 +16,6 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
-      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
@@ -142,6 +140,7 @@
       "https://kantan.cat",
       "https://libresearch.space",
       "https://priv.au",
+      "https://sear.lurx.net",
       "https://search.catboy.house",
       "https://search.femboy.ad",
       "https://search.im-in.space",
