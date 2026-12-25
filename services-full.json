@@ -52,7 +52,6 @@
       "https://nitter.ip6arpa.uk",
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
-      "https://nitter.tiekoetter.com",
       "https://shitter.privacy2026.st",
       "https://xcopy.uk"
     ]
@@ -73,6 +72,7 @@
     "fallback": "https://simplytranslate.org",
     "instances": [
       "https://simplytranslate.leemoon.network",
+      "https://simplytranslate.org",
       "https://st.odyssey346.dev",
       "https://translate.slipfox.xyz",
       "https://translate.tiekoetter.com"
@@ -84,6 +84,7 @@
     "fallback": "https://lingva.ml",
     "instances": [
       "https://lingva.garudalinux.org",
+      "https://lingva.lunar.icu",
       "https://lingva.ml"
     ]
   },
@@ -296,6 +297,7 @@
       "https://biblioreads.canine.tools",
       "https://biblioreads.ducks.party",
       "https://biblioreads.eu.org",
+      "https://biblioreads.lunar.icu",
       "https://biblioreads.mooo.com",
       "https://biblioreads.privacyredirect.com",
       "https://biblioreads.utilibre.org",

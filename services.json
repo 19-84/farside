@@ -42,8 +42,7 @@
     "instances": [
       "https://nitter.catsarch.com",
       "https://nitter.click",
-      "https://nitter.mizuki.st",
-      "https://nitter.tiekoetter.com"
+      "https://nitter.mizuki.st"
     ]
   },
   {
@@ -61,6 +60,7 @@
     "fallback": "https://simplytranslate.org",
     "instances": [
       "https://simplytranslate.leemoon.network",
+      "https://simplytranslate.org",
       "https://st.odyssey346.dev",
       "https://translate.slipfox.xyz",
       "https://translate.tiekoetter.com"
@@ -70,7 +70,9 @@
     "type": "lingva",
     "test_url": "/auto/en/hola",
     "fallback": "https://lingva.ml",
-    "instances": []
+    "instances": [
+      "https://lingva.lunar.icu"
+    ]
   },
   {
     "type": "mozhi",
@@ -273,6 +275,7 @@
     "instances": [
       "https://biblioreads.canine.tools",
       "https://biblioreads.ducks.party",
+      "https://biblioreads.lunar.icu",
       "https://biblioreads.privacyredirect.com",
       "https://biblioreads.vercel.app",
       "https://br.bloat.cat"
