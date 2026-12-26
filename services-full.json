@@ -4,10 +4,10 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
-      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -16,10 +16,10 @@
     "test_url": "/r/popular",
     "fallback": "https://redlib.privacyredirect.com",
     "instances": [
+      "https://redlib.catsarch.com",
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
-      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -38,6 +38,7 @@
     "fallback": "https://invidious.tiekoetter.com",
     "instances": [
       "https://inv.nadeko.net",
+      "https://invidious.nerdvpn.de",
       "https://invidious.tiekoetter.com",
       "https://yt.chocolatemoo53.com"
     ]
@@ -52,6 +53,7 @@
       "https://nitter.ip6arpa.uk",
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
+      "https://nitter.tiekoetter.com",
       "https://shitter.privacy2026.st",
       "https://xcopy.uk"
     ]
@@ -112,6 +114,7 @@
     "instances": [
       "https://anaimg.starbeamrainbowlabs.com",
       "https://imgur.artemislena.eu",
+      "https://imgur.nerdvpn.de",
       "https://r.opnxng.com",
       "https://ri.bcow.xyz",
       "https://ri.nadeko.net",
@@ -143,7 +146,6 @@
       "https://priv.au",
       "https://sear.lurx.net",
       "https://search.catboy.house",
-      "https://search.femboy.ad",
       "https://search.im-in.space",
       "https://search.incyberia.net",
       "https://search.inetol.net",
@@ -222,7 +224,6 @@
       "https://breezewiki.com",
       "https://breezewiki.moonshadow.dev",
       "https://breezewiki.nadeko.net",
-      "https://breezewiki.pussthecat.org",
       "https://breezewiki.woodland.cafe",
       "https://bw.artemislena.eu",
       "https://fandom.reallyaweso.me",
@@ -235,6 +236,7 @@
     "fallback": "https://gothub.projectsegfau.lt",
     "instances": [
       "https://gothub.dev.projectsegfau.lt",
+      "https://gothub.lunar.icu",
       "https://gothub.projectsegfau.lt"
     ]
   },
@@ -247,7 +249,8 @@
       "https://anonflow.aketawi.space",
       "https://ao.bloat.cat",
       "https://ao.owo.si",
-      "https://o.sudovanilla.org"
+      "https://o.sudovanilla.org",
+      "https://soflow.nerdvpn.de"
     ]
   },
   {
