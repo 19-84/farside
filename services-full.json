@@ -50,7 +50,6 @@
     "instances": [
       "https://nitter.catsarch.com",
       "https://nitter.click",
-      "https://nitter.ip6arpa.uk",
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
       "https://nitter.tiekoetter.com",
@@ -127,7 +126,6 @@
       "https://rimgo.hostux.net",
       "https://rimgo.nohost.network",
       "https://rimgo.privacyredirect.com",
-      "https://rimgo.reallyaweso.me",
       "https://rmgur.com"
     ]
   },
@@ -153,6 +151,7 @@
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
+      "https://search.pereira.is",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
       "https://search.serpensin.com",
@@ -164,7 +163,6 @@
       "https://searx.namejeff.xyz",
       "https://searx.oloke.xyz",
       "https://searx.ononoki.org",
-      "https://searx.party",
       "https://searx.rhscz.eu",
       "https://searx.ro",
       "https://searx.tiekoetter.com",
@@ -195,10 +193,7 @@
     "type": "libremdb",
     "test_url": "/title/tt0133093",
     "fallback": "https://libremdb.r4fo.com",
-    "instances": [
-      "https://d.opnxng.com",
-      "https://libremdb.jeikobu.net"
-    ]
+    "instances": []
   },
   {
     "type": "dumb",
