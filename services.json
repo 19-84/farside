@@ -33,7 +33,6 @@
     "fallback": "https://invidious.tiekoetter.com",
     "instances": [
       "https://inv.nadeko.net",
-      "https://invidious.nerdvpn.de",
       "https://invidious.tiekoetter.com",
       "https://yt.chocolatemoo53.com"
     ]
@@ -63,9 +62,20 @@
     "test_url": "/?engine=google&text=simplicado",
     "fallback": "https://simplytranslate.org",
     "instances": [
+      "https://simplytranslate.esmailelbob.xyz",
       "https://simplytranslate.leemoon.network",
+      "https://simplytranslate.manerakai.com",
       "https://simplytranslate.org",
+      "https://simplytranslate.pussthecat.org",
       "https://st.odyssey346.dev",
+      "https://st.privacydev.net",
+      "https://st.tokhmi.xyz",
+      "https://tl.vern.cc",
+      "https://translate.bus-hit.me",
+      "https://translate.josias.dev",
+      "https://translate.northboot.xyz",
+      "https://translate.priv.pw",
+      "https://translate.riverside.rocks",
       "https://translate.slipfox.xyz",
       "https://translate.tiekoetter.com"
     ]
@@ -91,6 +101,7 @@
       "https://mozhi.ducks.party",
       "https://mozhi.pussthecat.org",
       "https://mzh.dc09.xyz",
+      "https://translate.nerdvpn.de",
       "https://translate.privacyredirect.com",
       "https://translate.projectsegfau.lt"
     ]
@@ -102,7 +113,6 @@
     "instances": [
       "https://anaimg.starbeamrainbowlabs.com",
       "https://imgur.artemislena.eu",
-      "https://imgur.nerdvpn.de",
       "https://r.opnxng.com",
       "https://ri.bcow.xyz",
       "https://ri.nadeko.net",
@@ -110,9 +120,15 @@
       "https://rimgo.bloat.cat",
       "https://rimgo.canine.tools",
       "https://rimgo.catsarch.com",
+      "https://rimgo.darkness.services",
       "https://rimgo.ducks.party",
       "https://rimgo.hostux.net",
+      "https://rimgo.manerakai.com",
       "https://rimgo.privacyredirect.com",
+      "https://rimgo.proxik.cloud",
+      "https://rimgo.pussthecat.org",
+      "https://rimgo.reallyaweso.me",
+      "https://rimgo.wuemeli.com",
       "https://rmgur.com"
     ]
   },
@@ -131,7 +147,6 @@
       "https://priv.au",
       "https://sear.lurx.net",
       "https://search.catboy.house",
-      "https://search.femboy.ad",
       "https://search.im-in.space",
       "https://search.incyberia.net",
       "https://search.inetol.net",
@@ -151,6 +166,7 @@
       "https://searx.namejeff.xyz",
       "https://searx.oloke.xyz",
       "https://searx.ononoki.org",
+      "https://searx.party",
       "https://searx.rhscz.eu",
       "https://searx.ro",
       "https://searx.tiekoetter.com",
@@ -256,9 +272,10 @@
     "test_url": "/19-84/farside",
     "fallback": "https://gothub.projectsegfau.lt",
     "instances": [
-      "https://gothub.dev.projectsegfau.lt",
+      "https://gothub.libre.tw",
       "https://gothub.lunar.icu",
-      "https://gothub.projectsegfau.lt"
+      "https://gothub.r4fo.com",
+      "https://gothub.wuemeli.com"
     ]
   },
   {
@@ -292,8 +309,7 @@
       "https://overflow.lunar.icu",
       "https://overflow.projectsegfau.lt",
       "https://overflow.r4fo.com",
-      "https://overflow.smnz.de",
-      "https://soflow.nerdvpn.de"
+      "https://overflow.smnz.de"
     ]
   },
   {
