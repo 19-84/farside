@@ -62,20 +62,9 @@
     "test_url": "/?engine=google&text=simplicado",
     "fallback": "https://simplytranslate.org",
     "instances": [
-      "https://simplytranslate.esmailelbob.xyz",
       "https://simplytranslate.leemoon.network",
-      "https://simplytranslate.manerakai.com",
       "https://simplytranslate.org",
-      "https://simplytranslate.pussthecat.org",
       "https://st.odyssey346.dev",
-      "https://st.privacydev.net",
-      "https://st.tokhmi.xyz",
-      "https://tl.vern.cc",
-      "https://translate.bus-hit.me",
-      "https://translate.josias.dev",
-      "https://translate.northboot.xyz",
-      "https://translate.priv.pw",
-      "https://translate.riverside.rocks",
       "https://translate.slipfox.xyz",
       "https://translate.tiekoetter.com"
     ]
@@ -101,7 +90,6 @@
       "https://mozhi.ducks.party",
       "https://mozhi.pussthecat.org",
       "https://mzh.dc09.xyz",
-      "https://translate.nerdvpn.de",
       "https://translate.privacyredirect.com",
       "https://translate.projectsegfau.lt"
     ]
@@ -120,15 +108,10 @@
       "https://rimgo.bloat.cat",
       "https://rimgo.canine.tools",
       "https://rimgo.catsarch.com",
-      "https://rimgo.darkness.services",
       "https://rimgo.ducks.party",
       "https://rimgo.hostux.net",
       "https://rimgo.manerakai.com",
       "https://rimgo.privacyredirect.com",
-      "https://rimgo.proxik.cloud",
-      "https://rimgo.pussthecat.org",
-      "https://rimgo.reallyaweso.me",
-      "https://rimgo.wuemeli.com",
       "https://rmgur.com"
     ]
   },
@@ -154,7 +137,6 @@
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
-      "https://search.pereira.is",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
       "https://search.serpensin.com",
@@ -235,11 +217,8 @@
     "fallback": "https://gothub.projectsegfau.lt",
     "instances": [
       "https://gothub.dev.projectsegfau.lt",
-      "https://gothub.libre.tw",
       "https://gothub.lunar.icu",
-      "https://gothub.projectsegfau.lt",
-      "https://gothub.r4fo.com",
-      "https://gothub.wuemeli.com"
+      "https://gothub.projectsegfau.lt"
     ]
   },
   {
@@ -268,6 +247,7 @@
       "https://4get.nadeko.net",
       "https://4get.neco.lol",
       "https://4get.nigga.pt",
+      "https://4get.nologs.lol",
       "https://4get.privadency.com",
       "https://4get.sny.sh",
       "https://4get.sudovanilla.org",
