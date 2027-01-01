@@ -8,7 +8,6 @@
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
-      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -21,7 +20,6 @@
       "https://redlib.cow.rip",
       "https://redlib.hbubli.cc",
       "https://redlib.privadency.com",
-      "https://redlib.tiekoetter.com",
       "https://redlib.utilibre.org"
     ]
   },
@@ -50,7 +48,7 @@
     "fallback": "https://nitter.jaydenha.uk",
     "instances": [
       "https://nitter.catsarch.com",
-      "https://nitter.click",
+      "https://nitter.ip6arpa.uk",
       "https://nitter.mizuki.st",
       "https://nitter.netbub.com",
       "https://nitter.tiekoetter.com",
@@ -143,7 +141,6 @@
       "https://kantan.cat",
       "https://libresearch.space",
       "https://priv.au",
-      "https://sear.lurx.net",
       "https://search.catboy.house",
       "https://search.im-in.space",
       "https://search.incyberia.net",
@@ -152,6 +149,7 @@
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
+      "https://search.pereira.is",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
       "https://search.serpensin.com",
@@ -161,7 +159,6 @@
       "https://searx.idler.me",
       "https://searx.linxx.net",
       "https://searx.namejeff.xyz",
-      "https://searx.oloke.xyz",
       "https://searx.ononoki.org",
       "https://searx.party",
       "https://searx.rhscz.eu",
@@ -223,6 +220,7 @@
       "https://breezewiki.com",
       "https://breezewiki.moonshadow.dev",
       "https://breezewiki.nadeko.net",
+      "https://breezewiki.private.coffee",
       "https://breezewiki.woodland.cafe",
       "https://bw.artemislena.eu",
       "https://fandom.reallyaweso.me",
@@ -244,12 +242,10 @@
     "test_url": "/questions/6591213/how-do-i-rename-a-local-git-branch",
     "fallback": "https://overflow.hostux.net",
     "instances": [
-      "https://a.opnxng.com",
       "https://anonflow.aketawi.space",
       "https://ao.bloat.cat",
       "https://ao.owo.si",
-      "https://o.sudovanilla.org",
-      "https://overflow.canine.tools"
+      "https://o.sudovanilla.org"
     ]
   },
   {
@@ -269,7 +265,6 @@
       "https://4get.nigga.pt",
       "https://4get.nologs.lol",
       "https://4get.privadency.com",
-      "https://4get.sny.sh",
       "https://4get.sudovanilla.org",
       "https://search.fischbytes.de",
       "https://search.mint.lgbt",
@@ -286,7 +281,6 @@
       "https://tent.canine.tools",
       "https://tent.notbig.business",
       "https://tent.private.coffee",
-      "https://tent.sny.sh",
       "https://tent.xnand.xyz",
       "https://tn.dc09.xyz",
       "https://tn.maid.zone"
