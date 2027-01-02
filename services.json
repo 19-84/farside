@@ -30,7 +30,6 @@
     "test_url": "/watch?v=eBGIQ7ZuuiU",
     "fallback": "https://invidious.tiekoetter.com",
     "instances": [
-      "https://inv.nadeko.net",
       "https://invidious.tiekoetter.com",
       "https://yt.chocolatemoo53.com"
     ]
@@ -41,6 +40,7 @@
     "fallback": "https://nitter.jaydenha.uk",
     "instances": [
       "https://nitter.catsarch.com",
+      "https://nitter.click",
       "https://nitter.mizuki.st",
       "https://nitter.tiekoetter.com"
     ]
@@ -126,14 +126,13 @@
       "https://libresearch.space",
       "https://priv.au",
       "https://search.catboy.house",
-      "https://search.im-in.space",
+      "https://search.femboy.ad",
       "https://search.incyberia.net",
       "https://search.inetol.net",
       "https://search.jeremyh.xyz",
       "https://search.liuzj.net",
       "https://search.lumy.live",
       "https://search.minus27315.dev",
-      "https://search.pereira.is",
       "https://search.rhscz.eu",
       "https://search.rowie.at",
       "https://search.serpensin.com",
@@ -144,7 +143,6 @@
       "https://searx.linxx.net",
       "https://searx.namejeff.xyz",
       "https://searx.ononoki.org",
-      "https://searx.party",
       "https://searx.rhscz.eu",
       "https://searx.ro",
       "https://searx.tiekoetter.com",
